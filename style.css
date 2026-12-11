@@ -1,6 +1,8 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+/*@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');*/
 
-/* ---------- Variáveis: troque as cores num lugar só ---------- */
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap');
+
+
 :root {
   --texto: #1b0b3a;                       /* nome e textos */
   --roxo-botao: #5b1a7a;                  /* texto dos botões */
@@ -13,7 +15,7 @@
 body {
   margin: 0;
   min-height: 100vh;
-  font-family: "Inter";
+  font-family: "Bricolage Grotesque";
   color: var(--texto);
 
   
@@ -53,7 +55,7 @@ body {
 
 .nome {
   margin: 0.75rem 0 0.25rem;
-  font-size: 1.375rem;
+  font-size: 1.6rem;
   font-weight: 700;
 }
 
@@ -76,7 +78,7 @@ body {
   padding: 0.65rem 1rem;
   text-align: center;
   text-decoration: none; 
-  font: "inter";
+  font: "Bricolage Grotesque";
   color: var(--roxo-botao);
   background: transparent;
   border: 1px solid var(--borda-botao);
@@ -116,8 +118,8 @@ body {
 
 .redes svg {
   display: block;
-  width: 40px;
-  height: 40px;
+  width: 35px;
+  height: 35px;
   fill: currentColor;
 }
 
